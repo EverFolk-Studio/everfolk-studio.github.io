@@ -233,14 +233,7 @@
           "NSFaceIDUsageDescription": "Barrio de Fantasía utiliza Face ID para proteger tus votaciones privadas, alineaciones y notas del partido."
         }
       },
-      "screenshotURLs": [
-        "https://everfolk-studio.github.io/sideload/screenshots/barriofantasia/01.png"
-      ],
-      "screenshots": [
-        {
-          "imageURL": "https://sideload.wacko87.es/screenshots/barriofantasia/01.png"
-        }
-      ]
+      "screenshotURLs": []
     },
     {
       "name": "Bitácora de Viajes",
