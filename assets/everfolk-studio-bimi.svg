@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="0 0 100 100">
+  <title>EverFolk Studio</title>
+  <rect x="0" y="0" width="100" height="100" rx="22" fill="#0B1220"/>
+  <rect x="16" y="16" width="68" height="68" rx="14" fill="#0F1B33" stroke="#1E90FF" stroke-width="4"/>
+  <path d="M30 33 H49 V40 H37 V46 H47 V53 H37 V60 H49 V67 H30 Z" fill="#E6F4FF"/>
+  <path d="M54 33 H72 V40 H61 V47 H70 V54 H61 V67 H54 Z" fill="#38BDF8"/>
+</svg>
