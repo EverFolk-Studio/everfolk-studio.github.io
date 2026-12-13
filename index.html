@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EverFolk Studio — Apps iOS Nativas en Swift 6 &amp; SwiftUI</title>
+  <meta name="description" content="Estudio independiente de aplicaciones iOS nativas en Swift 6 y SwiftUI. Privacidad local-first, cero rastreadores y distribución directa vía SideStore." />
+  <meta property="og:title" content="EverFolk Studio — Indie iOS Apps" />
+  <meta property="og:description" content="Aplicaciones iOS nativas en Swift 6 y SwiftUI. Privacidad local primero y cero rastreadores." />
+  <meta property="og:image" content="https://everfolkstudio.es/sideload/icons/source-header.png" />
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <style>
+    :root {
+      --bg: #060911;
+      --surface: #0e1422;
+      --surface-2: #151d30;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(10, 132, 255, 0.45);
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --dim: #6b7280;
+      --blue: #0a84ff;
+      --cyan: #00d2ff;
+      --violet: #7c4dff;
+    }
+    * { box-sizing: border-box; }
+    html, body { scroll-behavior: smooth; overflow-x: hidden; max-width: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .glow-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      background:
+        radial-gradient(800px 420px at 50% -80px, rgba(10, 132, 255, 0.20), transparent 70%),
+        radial-gradient(600px 360px at 85% 20%, rgba(124, 77, 255, 0.12), transparent 70%);
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+    /* Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(6, 9, 17, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 17px;
+      letter-spacing: -0.01em;
+    }
+    .brand img { width: 42px; height: 42px; border-radius: 11px; }
+    .nav-links { display: flex; align-items: center; gap: 24px; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--text); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s, background 0.15s, border-color 0.15s;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--blue), #4f6ef7);
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(10, 132, 255, 0.25);
+    }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover { border-color: rgba(255, 255, 255, 0.22); background: var(--surface-2); }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 56px;
+      text-align: center;
+    }
+    .hero-logo-wrap {
+      display: inline-flex;
+      padding: 6px;
+      border-radius: 34px;
+      background: linear-gradient(135deg, rgba(10, 132, 255, 0.35), rgba(124, 77, 255, 0.35));
+      box-shadow: 0 20px 60px rgba(10, 132, 255, 0.28);
+      margin-bottom: 24px;
+    }
+    .hero-logo {
+      display: block;
+      width: 140px;
+      height: 140px;
+      border-radius: 28px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(10, 132, 255, 0.10);
+      border: 1px solid rgba(10, 132, 255, 0.28);
+      color: #7cc4ff;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+    .hero h1 {
+      margin: 0 auto 18px;
+      max-width: 760px;
+      font-size: clamp(34px, 5.5vw, 56px);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #ffffff 20%, #7cc4ff 65%, #a78bfa 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero p {
+      margin: 0 auto 30px;
+      max-width: 600px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 44px;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      max-width: 640px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 12px;
+    }
+    .stat strong { display: block; font-size: 22px; font-weight: 700; color: #fff; }
+    .stat span { font-size: 12px; color: var(--muted); }
+
+    /* Sections */
+    section { padding: 48px 0; }
+    .sec-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .sec-head h2 { margin: 0; font-size: 28px; letter-spacing: -0.02em; }
+    .sec-head p { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
+
+    /* Apps Grid */
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+      gap: 16px;
+    }
+    .app-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .app-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+    .app-top { display: flex; align-items: center; gap: 14px; }
+    .app-top img {
+      width: 60px;
+      height: 60px;
+      border-radius: 15px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .app-name { font-size: 17px; font-weight: 700; margin: 0; }
+    .app-meta { display: flex; align-items: center; gap: 8px; margin-top: 4px; flex-wrap: wrap; }
+    .badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(10, 132, 255, 0.14);
+      color: #7cc4ff;
+    }
+    .badge-cat {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--muted);
+    }
+    .app-desc { margin: 0; font-size: 14px; color: var(--muted); flex: 1; }
+    .app-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--dim);
+    }
+    .app-foot code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    /* Pillars */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .pillar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+    }
+    .pillar-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: rgba(10, 132, 255, 0.14);
+      color: #7cc4ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      margin-bottom: 14px;
+    }
+    .pillar h3 { margin: 0 0 8px; font-size: 17px; }
+    .pillar p { margin: 0; font-size: 14px; color: var(--muted); }
+
+    /* SideStore Box */
+    .sidestore-box {
+      background: linear-gradient(135deg, rgba(10, 132, 255, 0.12), rgba(124, 77, 255, 0.10));
+      border: 1px solid rgba(10, 132, 255, 0.28);
+      border-radius: 24px;
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 28px;
+      align-items: center;
+      max-width: 100%;
+    }
+    .sidestore-box > * { min-width: 0; }
+    .url-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(6, 9, 17, 0.75);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin: 16px 0;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .url-bar code {
+      flex: 1 1 0%;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-size: 13px;
+      color: #93c5fd;
+    }
+    .steps { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+    .steps li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: rgba(6, 9, 17, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: var(--blue);
+      color: #fff;
+      font-weight: 700;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 36px;
+      padding: 32px 0 48px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      color: var(--dim);
+      font-size: 13px;
+    }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
+    .foot-links { display: flex; gap: 20px; flex-wrap: wrap; }
+
+    @media (max-width: 780px) {
+      .nav-links { display: none; }
+      .hero { padding: 40px 0 44px; }
+      .hero-logo { width: 116px; height: 116px; border-radius: 24px; }
+      .hero-logo-wrap { border-radius: 29px; }
+      .sidestore-box { grid-template-columns: 1fr; padding: 22px 18px; }
+      .stats { grid-template-columns: 1fr; gap: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="glow-bg"></div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">
+        <img src="./logo.png" alt="EverFolk Studio" />
+        <span>EverFolk Studio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#apps">Aplicaciones</a>
+        <a href="#filosofia">Filosofía</a>
+        <a href="#sidestore">SideStore</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn-primary" href="sidestore://source?url=https://everfolkstudio.es/sideload/apps.json">Añadir a SideStore</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-logo-wrap">
+        <img class="hero-logo" src="./logo.png" alt="EverFolk Studio" />
+      </div>
+      <br />
+      <div class="pill">Swift 6 · SwiftUI · Local-First</div>
+      <h1><span class="gradient-text">Apps iOS nativas diseñadas para durar y respetar tu privacidad.</span></h1>
+      <p>EverFolk Studio es un estudio independiente dedicado a crear aplicaciones rápidas, limpias y sin rastreadores para iPhone y iPad.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="sidestore://source?url=https://everfolkstudio.es/sideload/apps.json">Instalar vía SideStore</a>
+        <a class="btn btn-secondary" href="https://github.com/EverFolk-Studio" target="_blank" rel="noopener">GitHub Organization</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>8 Apps</strong><span>Nativas iOS 17+</span></div>
+        <div class="stat"><strong>0 Trackers</strong><span>Sin analítica ni anuncios</span></div>
+        <div class="stat"><strong>SHA-256</strong><span>IPAs verificados</span></div>
+      </div>
+    </section>
+
+    <section id="apps">
+      <div class="sec-head">
+        <div>
+          <h2>Catálogo de Aplicaciones</h2>
+          <p>Todas nuestras apps disponibles en el repositorio oficial de EverFolk Studio.</p>
+        </div>
+      </div>
+      <div class="apps-grid" id="apps-grid">
+        <article class="app-card">
+          <div class="app-top">
+            <img src="./sideload/icons/reelmind.png" alt="ReelMind" />
+            <div>
+              <h3 class="app-name">ReelMind</h3>
+              <div class="app-meta"><span class="badge">v0.9.0</span><span class="badge badge-cat">Productividad</span></div>
+            </div>
+          </div>
+          <p class="app-desc">Archivo inteligente de vídeos, reels y enlaces con resúmenes, extracción de prompts e IA local o autohospedada.</p>
+          <div class="app-foot"><code>es.everfolkstudio.ReelMind</code><span>iOS 17+</span></div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-top">
+            <img src="./sideload/icons/paladar.png" alt="Paladar" />
+            <div>
+              <h3 class="app-name">Paladar</h3>
+              <div class="app-meta"><span class="badge">v0.9.0</span><span class="badge badge-cat">Gastronomía</span></div>
+            </div>
+          </div>
+          <p class="app-desc">Diario gastronómico personal con mapa interactivo en MapKit, valoración de platos y sincronización privada en iCloud.</p>
+          <div class="app-foot"><code>es.everfolkstudio.paladares</code><span>iOS 17+</span></div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-top">
+            <img src="./sideload/icons/bitacoraviajes.png" alt="Bitácora de Viajes" />
+            <div>
+              <h3 class="app-name">Bitácora de Viajes</h3>
+              <div class="app-meta"><span class="badge">v0.9.0</span><span class="badge badge-cat">Viajes</span></div>
+            </div>
+          </div>
+          <p class="app-desc">Pasaporte digital, sellos, vitrina de recuerdos y diario de rutas con widgets y Live Activities nativas.</p>
+          <div class="app-foot"><code>es.everfolkstudio.bitacora</code><span>iOS 17+</span></div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-top">
+            <img src="./sideload/icons/barriofantasia.png" alt="Barrio Fantasía" />
+            <div>
+              <h3 class="app-name">Barrio Fantasía</h3>
+              <div class="app-meta"><span class="badge">v0.9.0</span><span class="badge badge-cat">Deportes</span></div>
+            </div>
+          </div>
+          <p class="app-desc">Gestión de ligas amateur de fútbol con pizarra táctica 2D, votaciones MVP, actas en PDF y estadísticas.</p>
+          <div class="app-foot"><code>es.everfolkstudio.barriodefantasia</code><span>iOS 17+</span></div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-top">
+            <img src="./sideload/icons/casagastos.png" alt="CasaGastos" />
+            <div>
+              <h3 class="app-name">CasaGastos</h3>
+              <div class="app-meta"><span class="badge">v0.9.0</span><span class="badge badge-cat">Finanzas</span></div>
+            </div>
+          </div>
+          <p class="app-desc">Control de gastos fijos, compras, ingresos y préstamos 100% local en el dispositivo con cuenta protegida.</p>
+          <div class="app-foot"><code>es.everfolkstudio.casagastos</code><span>iOS 17+</span></div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-top">
+            <img src="./sideload/icons/garantia-plus.png" alt="Garantía Plus" />
+            <div>
+              <h3 class="app-name">Garantía Plus</h3>
+              <div class="app-meta"><span class="badge">v0.9.0</span><span class="badge badge-cat">Utilidades</span></div>
+            </div>
+          </div>
+          <p class="app-desc">Gestor local de garantías, facturas y fechas de vencimiento construido con SwiftData sin dependencias externas.</p>
+          <div class="app-foot"><code>es.everfolkstudio.garantiaplus</code><span>iOS 17+</span></div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-top">
+            <img src="./sideload/icons/tubeplus.png" alt="TubePlus" />
+            <div>
+              <h3 class="app-name">TubePlus</h3>
+              <div class="app-meta"><span class="badge">v0.9.0</span><span class="badge badge-cat">Entretenimiento</span></div>
+            </div>
+          </div>
+          <p class="app-desc">Reproductor y gestor de listas de vídeo limpio, sin distracciones ni rastreadores de terceros.</p>
+          <div class="app-foot"><code>es.everfolkstudio.tubeplus</code><span>iOS 17+</span></div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-top">
+            <img src="./sideload/icons/estadio-tv.png" alt="Estadio TV" />
+            <div>
+              <h3 class="app-name">Estadio TV</h3>
+              <div class="app-meta"><span class="badge">v0.9.0</span><span class="badge badge-cat">Deportes</span></div>
+            </div>
+          </div>
+          <p class="app-desc">Cliente deportivo nativo con soporte para listas externas, programación de partidos y widgets en tiempo real.</p>
+          <div class="app-foot"><code>es.everfolkstudio.estadiotv</code><span>iOS 17+</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="filosofia">
+      <div class="sec-head">
+        <div>
+          <h2>Principios de Diseño e Ingeniería</h2>
+          <p>Software pensado para el usuario, no para recolectar datos.</p>
+        </div>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-icon">⚡</div>
+          <h3>100% Nativo en Swift 6</h3>
+          <p>Arquitectura MVVM con SwiftUI, concurrencia estricta, SwiftData y frameworks nativos de Apple sin capas web pesadas.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🔒</div>
+          <h3>Privacidad Local-First</h3>
+          <p>Tus datos permanecen en tu iPhone, en tu iCloud privado o en tu propio servidor. Cero SDKs de publicidad o telemetría.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">📦</div>
+          <h3>Distribución Verificada</h3>
+          <p>Cada compilación publicada en nuestra fuente incluye firma de integridad SHA-256 y notas de versión transparentes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sidestore">
+      <div class="sidestore-box">
+        <div>
+          <h2 style="margin:0 0 10px;font-size:26px;">Instala nuestras apps con SideStore</h2>
+          <p style="margin:0;color:var(--muted);font-size:15px;">Añade el repositorio oficial de EverFolk Studio en un toque para instalar y recibir actualizaciones automáticas en tu iPhone.</p>
+          <div class="url-bar">
+            <code id="source-url">https://everfolkstudio.es/sideload/apps.json</code>
+            <button class="btn btn-secondary" style="padding:7px 12px;font-size:12px;" onclick="copySource(this)">Copiar</button>
+          </div>
+          <a class="btn btn-primary" href="sidestore://source?url=https://everfolkstudio.es/sideload/apps.json">Abrir en SideStore</a>
+        </div>
+        <ol class="steps">
+          <li><span class="step-num">1</span><span>Abre <strong>SideStore</strong> o <strong>AltStore</strong> en tu iPhone y ve a la pestaña <em>Sources</em>.</span></li>
+          <li><span class="step-num">2</span><span>Pulsa <strong>Añadir</strong> y pega la URL del repositorio (o usa el botón directo <em>Abrir en SideStore</em>).</span></li>
+          <li><span class="step-num">3</span><span>Elige cualquier app del catálogo e instálala con un toque.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <footer id="contacto">
+      <div>© 2026 <strong>EverFolk Studio</strong> · España</div>
+      <div class="foot-links">
+        <a href="https://github.com/EverFolk-Studio" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://everfolkstudio.es/sideload/apps.json">Manifest JSON</a>
+        <a href="mailto:contact@everfolkstudio.es">Contacto: contact@everfolkstudio.es</a>
+        <a href="mailto:copyright@everfolkstudio.es">DMCA: copyright@everfolkstudio.es</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    function copySource(btn) {
+      const url = document.getElementById("source-url").textContent;
+      navigator.clipboard.writeText(url).then(() => {
+        const prev = btn.textContent;
+        btn.textContent = "¡Copiado!";
+        setTimeout(() => btn.textContent = prev, 1800);
+      });
+    }
+  </script>
+</body>
+</html>
