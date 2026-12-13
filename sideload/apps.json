@@ -31,6 +31,12 @@
           "sha256": "5621fa9f6fb5d9735598945134706b705e6f4a4d8ce534ead030c5963e3fe440",
           "minOSVersion": "17.0"
         }
+      ],
+      "screenshotURLs": [
+        "https://everfolk-studio.github.io/sideload/screenshots/casagastos/01.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/casagastos/02.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/casagastos/03.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/casagastos/04.png"
       ]
     },
     {
@@ -58,6 +64,12 @@
           "sha256": "f4d3dce2d9406ffc8e7493e4bb7ad8b9f173a05de6032ae37ee9eb381dfce79e",
           "minOSVersion": "17.0"
         }
+      ],
+      "screenshotURLs": [
+        "https://everfolk-studio.github.io/sideload/screenshots/estadio-tv/01.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/estadio-tv/02.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/estadio-tv/03.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/estadio-tv/04.png"
       ]
     },
     {
@@ -85,6 +97,12 @@
           "sha256": "1b60a7b9775a78cc43d6cd980ab9c2517a2796d4875c0f3daed6ca1e325f95ce",
           "minOSVersion": "17.0"
         }
+      ],
+      "screenshotURLs": [
+        "https://everfolk-studio.github.io/sideload/screenshots/garantia-plus/01.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/garantia-plus/02.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/garantia-plus/03.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/garantia-plus/04.png"
       ]
     },
     {
@@ -112,6 +130,12 @@
           "sha256": "d886c9bcab18673a2c6f74c7dcd4b23e246b5091107218e060ef7addd910a6fe",
           "minOSVersion": "17.0"
         }
+      ],
+      "screenshotURLs": [
+        "https://everfolk-studio.github.io/sideload/screenshots/tubeplus/01.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/tubeplus/02.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/tubeplus/03.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/tubeplus/04.png"
       ]
     },
     {
@@ -199,7 +223,13 @@
         "privacy": {
           "NSLocationWhenInUseUsageDescription": "Paladar usa tu ubicación para mostrar restaurantes cercanos en el mapa y facilitar la búsqueda de sitios nuevos."
         }
-      }
+      },
+      "screenshotURLs": [
+        "https://everfolk-studio.github.io/sideload/screenshots/paladar/01.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/paladar/02.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/paladar/03.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/paladar/04.png"
+      ]
     },
     {
       "name": "Barrio Fantasía",
@@ -233,7 +263,12 @@
           "NSFaceIDUsageDescription": "Barrio de Fantasía utiliza Face ID para proteger tus votaciones privadas, alineaciones y notas del partido."
         }
       },
-      "screenshotURLs": []
+      "screenshotURLs": [
+        "https://everfolk-studio.github.io/sideload/screenshots/barriofantasia/01.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/barriofantasia/02.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/barriofantasia/03.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/barriofantasia/04.png"
+      ]
     },
     {
       "name": "Bitácora de Viajes",
