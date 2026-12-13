@@ -124,19 +124,19 @@
       "tintColor": "#6C5CE7",
       "category": "productivity",
       "version": "0.9.0",
-      "versionDate": "2026-12-13T11:09:42Z",
-      "versionDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (33).",
-      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.0-b33.ipa",
-      "size": 3258500,
+      "versionDate": "2026-12-13T11:57:10Z",
+      "versionDescription": "v0.9.0 (34): renombrado de organización desde la app.",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.0-b34.ipa",
+      "size": 3267471,
       "versions": [
         {
           "version": "0.9.0",
-          "buildVersion": "33",
-          "date": "2026-12-13T11:09:42Z",
-          "localizedDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (33).",
-          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.0-b33.ipa",
-          "size": 3258500,
-          "sha256": "421a49fc5cb7fdda1874771d6e06e7e9aa054ec1511e152ccf3e5b213c29df06",
+          "buildVersion": "34",
+          "date": "2026-12-13T11:57:10Z",
+          "localizedDescription": "v0.9.0 (34): renombrado de organización desde la app.",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.0-b34.ipa",
+          "size": 3267471,
+          "sha256": "cbeef833c2ba06b8e664eeca0636182b167723a73c0687b8add5ff2f6a974c5c",
           "minOSVersion": "17.0"
         }
       ],
@@ -165,7 +165,8 @@
         {
           "imageURL": "https://sideload.wacko87.es/screenshots/reelmind/04.png"
         }
-      ]
+      ],
+      "buildVersion": "34"
     },
     {
       "name": "Paladar",
