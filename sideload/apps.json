@@ -1,0 +1,316 @@
+{
+  "name": "EverFolk Studio",
+  "identifier": "es.everfolkstudio.sideload",
+  "subtitle": "Apps iOS nativas en Swift 6 y SwiftUI",
+  "description": "Repositorio oficial de EverFolk Studio.\n\n• Aplicaciones iOS nativas desarrolladas en Swift 6 y SwiftUI.\n• Arquitectura local-first, máxima privacidad y cero rastreadores.\n• Distribución directa y verificada mediante SHA-256.\n\nContacto y soporte: contact@everfolkstudio.es",
+  "website": "https://everfolk-studio.github.io",
+  "tintColor": "#0A84FF",
+  "apps": [
+    {
+      "name": "CasaGastos",
+      "bundleIdentifier": "es.everfolkstudio.casagastos",
+      "developerName": "EverFolk Studio",
+      "subtitle": "CasaGastos",
+      "localizedDescription": "Versión 1.0 (4)",
+      "iconURL": "https://everfolk-studio.github.io/sideload/icons/casagastos.png",
+      "tintColor": "#3B82F6",
+      "category": "finance",
+      "version": "0.9.0",
+      "versionDate": "2026-12-13T11:09:42Z",
+      "versionDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (1).",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/casagastos-0.9.0-b1.ipa",
+      "size": 1193407,
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "1",
+          "date": "2026-12-13T11:09:42Z",
+          "localizedDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (1).",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/casagastos-0.9.0-b1.ipa",
+          "size": 1193407,
+          "sha256": "e19058aebb86aaf08adaccbd828a06bc01477f671572fc6b95d329e7df721321",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Estadio TV",
+      "bundleIdentifier": "es.everfolkstudio.estadiotv",
+      "developerName": "EverFolk Studio",
+      "subtitle": "Estadio TV",
+      "localizedDescription": "Versión 1.4.14 (25)",
+      "iconURL": "https://everfolk-studio.github.io/sideload/icons/estadio-tv.png",
+      "tintColor": "#10B981",
+      "category": "sports",
+      "version": "0.9.0",
+      "versionDate": "2026-12-13T11:09:42Z",
+      "versionDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (26).",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/estadio-tv-0.9.0-b26.ipa",
+      "size": 2868640,
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "26",
+          "date": "2026-12-13T11:09:42Z",
+          "localizedDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (26).",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/estadio-tv-0.9.0-b26.ipa",
+          "size": 2868640,
+          "sha256": "f4d3dce2d9406ffc8e7493e4bb7ad8b9f173a05de6032ae37ee9eb381dfce79e",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Garantia Plus",
+      "bundleIdentifier": "es.everfolkstudio.garantiaplus",
+      "developerName": "EverFolk Studio",
+      "subtitle": "Garantia Plus",
+      "localizedDescription": "Versión 1.0",
+      "iconURL": "https://everfolk-studio.github.io/sideload/icons/garantia-plus.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "version": "0.9.0",
+      "versionDate": "2026-12-13T11:09:42Z",
+      "versionDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (1).",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/garantia-plus-0.9.0-b1.ipa",
+      "size": 1346046,
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "1",
+          "date": "2026-12-13T11:09:42Z",
+          "localizedDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (1).",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/garantia-plus-0.9.0-b1.ipa",
+          "size": 1346046,
+          "sha256": "cc53b69a7cfa46cf3991459fe5ede12698b217da5f5ca13442f905bdea0a1183",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "TubePlus",
+      "bundleIdentifier": "es.everfolkstudio.tubeplus",
+      "developerName": "EverFolk Studio",
+      "subtitle": "TubePlus",
+      "localizedDescription": "Versión 1.0.10 (26)",
+      "iconURL": "https://everfolk-studio.github.io/sideload/icons/tubeplus.png",
+      "tintColor": "#FF0000",
+      "category": "entertainment",
+      "version": "0.9.0",
+      "versionDate": "2026-12-13T11:09:42Z",
+      "versionDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (27).",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/tubeplus-0.9.0-b27.ipa",
+      "size": 2109598,
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "27",
+          "date": "2026-12-13T11:09:42Z",
+          "localizedDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (27).",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/tubeplus-0.9.0-b27.ipa",
+          "size": 2109598,
+          "sha256": "d886c9bcab18673a2c6f74c7dcd4b23e246b5091107218e060ef7addd910a6fe",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "ReelMind",
+      "bundleIdentifier": "es.everfolkstudio.ReelMind",
+      "developerName": "EverFolk Studio",
+      "subtitle": "Tu archivo inteligente de vídeos y enlaces con IA",
+      "localizedDescription": "ReelMind transforma los vídeos, reels y enlaces que guardas cada día en una base de conocimiento personal consultable mediante inteligencia artificial.\n\nCaracterísticas principales:\n• Bóveda inteligente (Vault): Guarda enlaces desde cualquier app usando la Share Extension nativa.\n• Transcripción y análisis IA: Extrae ideas clave, resúmenes y etiquetas automáticamente.\n• Ask Vault y Prompt Studio: Haz preguntas en lenguaje natural sobre todo lo que has guardado.\n• Modo autónomo y privacidad: Funciona de forma local o conectado a tu propio servidor sin rastreadores.\n• Bloqueo biométrico: Protege tu archivo personal con Face ID.",
+      "iconURL": "https://everfolk-studio.github.io/sideload/icons/reelmind.png",
+      "tintColor": "#6C5CE7",
+      "category": "productivity",
+      "version": "0.9.0",
+      "versionDate": "2026-12-13T11:09:42Z",
+      "versionDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (33).",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.0-b33.ipa",
+      "size": 3258500,
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "33",
+          "date": "2026-12-13T11:09:42Z",
+          "localizedDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (33).",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.0-b33.ipa",
+          "size": 3258500,
+          "sha256": "421a49fc5cb7fdda1874771d6e06e7e9aa054ec1511e152ccf3e5b213c29df06",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "ReelMind uses Face ID to securely lock and protect your AI vault and prompts."
+        }
+      },
+      "screenshotURLs": [
+        "https://everfolk-studio.github.io/sideload/screenshots/reelmind/01.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/reelmind/02.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/reelmind/03.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/reelmind/04.png"
+      ],
+      "screenshots": [
+        {
+          "imageURL": "https://sideload.wacko87.es/screenshots/reelmind/01.png"
+        },
+        {
+          "imageURL": "https://sideload.wacko87.es/screenshots/reelmind/02.png"
+        },
+        {
+          "imageURL": "https://sideload.wacko87.es/screenshots/reelmind/03.png"
+        },
+        {
+          "imageURL": "https://sideload.wacko87.es/screenshots/reelmind/04.png"
+        }
+      ]
+    },
+    {
+      "name": "Paladar",
+      "bundleIdentifier": "es.everfolkstudio.paladares",
+      "developerName": "EverFolk Studio",
+      "subtitle": "Diario gastronómico privado con mapa y CloudKit",
+      "localizedDescription": "Paladar es tu guía gastronómica personal para recordar cada restaurante que visitas, qué platos pedir y si merece la pena repetir.\n\nCaracterísticas principales:\n• Valoración rápida en 3 niveles: Repetiría, Me gustó o No me gustó, con historial completo de visitas.\n• Búsqueda y mapa con MapKit: Autocompletado de restaurantes en Apple Maps, pines por valoración y ruta directa.\n• Filtros avanzados: Filtra por tipo de cocina, rango de precio (€ – €€€€), barrio o plato favorito.\n• Fotos y notas de cata: Guarda recuerdos visuales y recomendaciones propias en cada visita.\n• Sincronización iCloud: Tu diario siempre al día entre iPhone y iPad mediante SwiftData + CloudKit.",
+      "iconURL": "https://everfolk-studio.github.io/sideload/icons/paladar.png",
+      "tintColor": "#E17055",
+      "category": "lifestyle",
+      "version": "0.9.0",
+      "versionDate": "2026-12-13T11:09:42Z",
+      "versionDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (13).",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/paladar-0.9.0-b13.ipa",
+      "size": 1503364,
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "13",
+          "date": "2026-12-13T11:09:42Z",
+          "localizedDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (13).",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/paladar-0.9.0-b13.ipa",
+          "size": 1503364,
+          "sha256": "a5667abc05e5e1291fae68e9c33a352450a6c5e8a449b8763bfd046f7af0d0f1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "Paladar usa tu ubicación para mostrar restaurantes cercanos en el mapa y facilitar la búsqueda de sitios nuevos."
+        }
+      }
+    },
+    {
+      "name": "Barrio Fantasía",
+      "bundleIdentifier": "es.everfolkstudio.barriodefantasia",
+      "developerName": "EverFolk Studio",
+      "subtitle": "Liga de fútbol de barrio, pizarra 2D y Fantasy",
+      "localizedDescription": "Barrio Fantasía lleva la gestión de tu liga de fútbol amateur al siguiente nivel con alineaciones tácticas, votaciones post-partido y clasificación Fantasy.\n\nCaracterísticas principales:\n• Pizarra táctica 2D interactiva: Posiciona jugadores por rol (POR, DEF, MED, DEL) con feedback háptico.\n• Votaciones fair-play 24h: Puntúa a tus compañeros (1.0 – 10.0) y elige al MVP con avisos antes del cierre.\n• Analítica con Swift Charts: Gráficas históricas de rendimiento y media de carrera.\n• Actas oficiales en PDF: Exporta hojas de partido en A4 listas para compartir por WhatsApp.\n• Acceso rápido y seguro: Sign in with Apple, códigos QR de equipo y protección con Face ID.",
+      "iconURL": "https://everfolk-studio.github.io/sideload/icons/barriofantasia.png",
+      "tintColor": "#00B894",
+      "category": "entertainment",
+      "version": "0.9.0",
+      "versionDate": "2026-12-13T11:09:42Z",
+      "versionDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (8).",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/barriofantasia-0.9.0-b8.ipa",
+      "size": 3051548,
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "8",
+          "date": "2026-12-13T11:09:42Z",
+          "localizedDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (8).",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/barriofantasia-0.9.0-b8.ipa",
+          "size": 3051548,
+          "sha256": "d0218847d11bcb6a70ab8f37897a0c77086b8ea24027ce752193d0f5635267d6",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Barrio de Fantasía utiliza Face ID para proteger tus votaciones privadas, alineaciones y notas del partido."
+        }
+      },
+      "screenshotURLs": [
+        "https://everfolk-studio.github.io/sideload/screenshots/barriofantasia/01.png"
+      ],
+      "screenshots": [
+        {
+          "imageURL": "https://sideload.wacko87.es/screenshots/barriofantasia/01.png"
+        }
+      ]
+    },
+    {
+      "name": "Bitácora de Viajes",
+      "bundleIdentifier": "es.everfolkstudio.bitacora",
+      "developerName": "EverFolk Studio",
+      "subtitle": "Crónicas en pareja, gabinete 3D y gastos compartidos",
+      "localizedDescription": "Bitácora de Viajes es una aplicación offline-first diseñada para documentar expediciones en pareja, coleccionar recuerdos numismáticos en 3D y cuadrar gastos sin esfuerzo.\n\nCaracterísticas principales:\n• Crónica a dos voces: Diario cronológico simultáneo desde dos puntos de vista con clima histórico.\n• Gabinete numismático 3D: Escáner inteligente con Vision + CoreImage para monedas y billetes a 120 FPS.\n• Divisor de gastos multidivisa: Cálculo automático de balances y gráficas interactivas con Swift Charts.\n• Exportación editorial: Genera libros de viaje listos para guardar o imprimir.\n• Privacidad total: Almacenamiento local con SwiftData, sincronización iCloud y bloqueo con Face ID.",
+      "iconURL": "https://everfolk-studio.github.io/sideload/icons/bitacoraviajes.png",
+      "tintColor": "#0984E3",
+      "category": "lifestyle",
+      "version": "0.9.0",
+      "versionDate": "2026-12-13T11:09:42Z",
+      "versionDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (4).",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/bitacoraviajes-0.9.0-b4.ipa",
+      "size": 2847699,
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "4",
+          "date": "2026-12-13T11:09:42Z",
+          "localizedDescription": "Iconografía unificada EverFolk Studio (Estilo 1) — v0.9.0 (4).",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/bitacoraviajes-0.9.0-b4.ipa",
+          "size": 2847699,
+          "sha256": "982275503b00e2c594e47718560d3c30a49464638dc7ccb3b608a4b268c4f96f",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Bitácora de Viajes requiere acceso a la cámara para capturar fotografías cenitales de monedas, billetes, tickets y recuerdos del viaje.",
+          "NSFaceIDUsageDescription": "Protege la privacidad de tus crónicas de viaje, memorias y gabinete numismático mediante autenticación biométrica.",
+          "NSPhotoLibraryAddUsageDescription": "Permite guardar en tu galería el libro de viaje editorial y fotografías optimizadas.",
+          "NSPhotoLibraryUsageDescription": "Bitácora de Viajes requiere acceso a tus fotos para añadir imágenes al álbum de crónicas y piezas numismáticas."
+        }
+      },
+      "screenshotURLs": [
+        "https://everfolk-studio.github.io/sideload/screenshots/bitacoraviajes/01.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/bitacoraviajes/02.png",
+        "https://everfolk-studio.github.io/sideload/screenshots/bitacoraviajes/03.png"
+      ],
+      "screenshots": [
+        {
+          "imageURL": "https://sideload.wacko87.es/screenshots/bitacoraviajes/01.png"
+        },
+        {
+          "imageURL": "https://sideload.wacko87.es/screenshots/bitacoraviajes/02.png"
+        },
+        {
+          "imageURL": "https://sideload.wacko87.es/screenshots/bitacoraviajes/03.png"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "Bienvenido a EverFolk Studio",
+      "identifier": "news-everfolk-launch-2026-12",
+      "caption": "Nuevo repositorio oficial en la nube de EverFolk Studio con todas nuestras apps iOS nativas.",
+      "date": "2026-12-13T11:30:00Z",
+      "tintColor": "#0A84FF",
+      "imageURL": "https://everfolk-studio.github.io/sideload/icons/source-header.png",
+      "notify": false
+    }
+  ],
+  "iconURL": "https://everfolk-studio.github.io/sideload/icons/source-icon.png",
+  "headerURL": "https://everfolk-studio.github.io/sideload/icons/source-header.png",
+  "featuredApps": [
+    "es.everfolkstudio.ReelMind",
+    "es.everfolkstudio.paladares",
+    "es.everfolkstudio.bitacora",
+    "es.everfolkstudio.barriodefantasia"
+  ]
+}
