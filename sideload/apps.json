@@ -147,20 +147,20 @@
       "iconURL": "https://everfolk-studio.github.io/sideload/icons/reelmind.png",
       "tintColor": "#6C5CE7",
       "category": "productivity",
-      "version": "0.9.4",
-      "versionDate": "2026-12-13T16:40:51Z",
-      "versionDescription": "v0.9.4 (38): ajuste de banner Gemini en texto grande (Dynamic Type) y verificación QA.",
-      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.4-b38.ipa",
-      "size": 3339614,
+      "version": "0.9.5",
+      "versionDate": "2026-12-14T09:46:58Z",
+      "versionDescription": "v0.9.5 (39): traducción rápida ES↔EN sin re-generar idioma de origen y enrutamiento directo al servidor.",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.5-b39.ipa",
+      "size": 3339512,
       "versions": [
         {
-          "version": "0.9.4",
-          "buildVersion": "38",
-          "date": "2026-12-13T16:40:51Z",
-          "localizedDescription": "v0.9.4 (38): ajuste de banner Gemini en texto grande (Dynamic Type) y verificación QA.",
-          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.4-b38.ipa",
-          "size": 3339614,
-          "sha256": "eb7becd8de219bae8c2ffab9378ab856d468ee01673620ee3c83450475fed164",
+          "version": "0.9.5",
+          "buildVersion": "39",
+          "date": "2026-12-14T09:46:58Z",
+          "localizedDescription": "v0.9.5 (39): traducción rápida ES↔EN sin re-generar idioma de origen y enrutamiento directo al servidor.",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.5-b39.ipa",
+          "size": 3339512,
+          "sha256": "9e1ca0dacd87a238324457cb874607e75c2f0c48f106b50570a2c0684467e485",
           "minOSVersion": "17.0"
         }
       ],
@@ -190,7 +190,7 @@
           "imageURL": "https://everfolk-studio.github.io/sideload/screenshots/reelmind/04.png"
         }
       ],
-      "buildVersion": "38"
+      "buildVersion": "39"
     },
     {
       "name": "Paladar",
