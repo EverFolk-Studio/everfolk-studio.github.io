@@ -147,20 +147,20 @@
       "iconURL": "https://everfolk-studio.github.io/sideload/icons/reelmind.png",
       "tintColor": "#6C5CE7",
       "category": "productivity",
-      "version": "0.9.5",
-      "versionDate": "2026-12-14T09:46:58Z",
-      "versionDescription": "v0.9.5 (39): traducción rápida ES↔EN sin re-generar idioma de origen y enrutamiento directo al servidor.",
-      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.5-b39.ipa",
-      "size": 3339512,
+      "version": "0.9.6",
+      "versionDate": "2026-12-14T15:42:36Z",
+      "versionDescription": "v0.9.6 (40): limpieza de referencias heredadas a com.reelmind en project.yml y App Group.",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.6-b40.ipa",
+      "size": 3338896,
       "versions": [
         {
-          "version": "0.9.5",
-          "buildVersion": "39",
-          "date": "2026-12-14T09:46:58Z",
-          "localizedDescription": "v0.9.5 (39): traducción rápida ES↔EN sin re-generar idioma de origen y enrutamiento directo al servidor.",
-          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.5-b39.ipa",
-          "size": 3339512,
-          "sha256": "9e1ca0dacd87a238324457cb874607e75c2f0c48f106b50570a2c0684467e485",
+          "version": "0.9.6",
+          "buildVersion": "40",
+          "date": "2026-12-14T15:42:36Z",
+          "localizedDescription": "v0.9.6 (40): limpieza de referencias heredadas a com.reelmind en project.yml y App Group.",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.6-b40.ipa",
+          "size": 3338896,
+          "sha256": "6d5c6d485f3b9401ad029a04e5b65a6afabf547a4e0384d4fef02c11202357f9",
           "minOSVersion": "17.0"
         }
       ],
@@ -190,7 +190,7 @@
           "imageURL": "https://everfolk-studio.github.io/sideload/screenshots/reelmind/04.png"
         }
       ],
-      "buildVersion": "39"
+      "buildVersion": "40"
     },
     {
       "name": "Paladar",
