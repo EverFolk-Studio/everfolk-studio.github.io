@@ -147,20 +147,20 @@
       "iconURL": "https://everfolk-studio.github.io/sideload/icons/reelmind.png",
       "tintColor": "#6C5CE7",
       "category": "productivity",
-      "version": "0.9.6",
-      "versionDate": "2026-12-14T15:42:36Z",
-      "versionDescription": "v0.9.6 (40): limpieza de referencias heredadas a com.reelmind en project.yml y App Group.",
-      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.6-b40.ipa",
-      "size": 3338896,
+      "version": "0.9.7",
+      "versionDate": "2026-12-15T20:16:39Z",
+      "versionDescription": "v0.9.7 (41): validación de contraseñas mínimo 8 caracteres alineada con Argon2id y revocación de sesión en servidor.",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.7-b41.ipa",
+      "size": 3339615,
       "versions": [
         {
-          "version": "0.9.6",
-          "buildVersion": "40",
-          "date": "2026-12-14T15:42:36Z",
-          "localizedDescription": "v0.9.6 (40): limpieza de referencias heredadas a com.reelmind en project.yml y App Group.",
-          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.6-b40.ipa",
-          "size": 3338896,
-          "sha256": "6d5c6d485f3b9401ad029a04e5b65a6afabf547a4e0384d4fef02c11202357f9",
+          "version": "0.9.7",
+          "buildVersion": "41",
+          "date": "2026-12-15T20:16:39Z",
+          "localizedDescription": "v0.9.7 (41): validación de contraseñas mínimo 8 caracteres alineada con Argon2id y revocación de sesión en servidor.",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.7-b41.ipa",
+          "size": 3339615,
+          "sha256": "a75e2a553387042d57a29e32fafa49235f323f68ee6482e0856ad20beeba5fbb",
           "minOSVersion": "17.0"
         }
       ],
@@ -190,7 +190,7 @@
           "imageURL": "https://everfolk-studio.github.io/sideload/screenshots/reelmind/04.png"
         }
       ],
-      "buildVersion": "40"
+      "buildVersion": "41"
     },
     {
       "name": "Paladar",
