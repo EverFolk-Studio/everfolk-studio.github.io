@@ -147,20 +147,20 @@
       "iconURL": "https://everfolk-studio.github.io/sideload/icons/reelmind.png",
       "tintColor": "#6C5CE7",
       "category": "productivity",
-      "version": "0.9.7",
-      "versionDate": "2026-12-15T20:16:39Z",
-      "versionDescription": "v0.9.7 (41): validación de contraseñas mínimo 8 caracteres alineada con Argon2id y revocación de sesión en servidor.",
-      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.7-b41.ipa",
-      "size": 3339615,
+      "version": "0.9.8",
+      "versionDate": "2026-12-19T11:15:45Z",
+      "versionDescription": "v0.9.8 (42): corregida edición en blanco al abrir un prompt guardado.",
+      "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.8-b42.ipa",
+      "size": 3343897,
       "versions": [
         {
-          "version": "0.9.7",
-          "buildVersion": "41",
-          "date": "2026-12-15T20:16:39Z",
-          "localizedDescription": "v0.9.7 (41): validación de contraseñas mínimo 8 caracteres alineada con Argon2id y revocación de sesión en servidor.",
-          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.7-b41.ipa",
-          "size": 3339615,
-          "sha256": "a75e2a553387042d57a29e32fafa49235f323f68ee6482e0856ad20beeba5fbb",
+          "version": "0.9.8",
+          "buildVersion": "42",
+          "date": "2026-12-19T11:15:45Z",
+          "localizedDescription": "v0.9.8 (42): corregida edición en blanco al abrir un prompt guardado.",
+          "downloadURL": "https://everfolk-studio.github.io/sideload/ipas/reelmind-0.9.8-b42.ipa",
+          "size": 3343897,
+          "sha256": "e9c30fad5787ff51a3cb204d0c0d29e04c74732a4fc9fde56deb30dd739eaf55",
           "minOSVersion": "17.0"
         }
       ],
@@ -190,7 +190,7 @@
           "imageURL": "https://everfolk-studio.github.io/sideload/screenshots/reelmind/04.png"
         }
       ],
-      "buildVersion": "41"
+      "buildVersion": "42"
     },
     {
       "name": "Paladar",
